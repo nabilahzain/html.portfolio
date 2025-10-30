@@ -1,0 +1,310 @@
+/* --- RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1c1c1c; 
+    color: #e8e5d7; 
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- NAVBAR --- */
+header {
+    background: rgba(20, 20, 20, 0.95);
+    backdrop-filter: blur(8px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #d7c89e;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav ul li a:hover {
+    color: #d7c89e;
+    transition: 0.3s;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('gambar_batik/hero.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 2rem;
+}
+
+.hero h2 {
+    margin-top: 50px;
+    font-size: 3rem;
+    font-family: 'Playfair Display', serif;
+    color: #f0e8d2;
+}
+
+.hero p {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #dcd6c1;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.8rem;
+  background-color: #d7c89e;
+  color: #1c1c1c;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #b5a473;
+}
+
+/* --- SEJARAH SECTION --- */
+section {
+  padding: 6rem 3rem;
+}
+
+.sejarah {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.sejarah img {
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.05);
+}
+
+.sejarah-text {
+  flex: 1;
+}
+
+.sejarah-text h3 {
+  font-size: 2rem;
+  color: #d7c89e;
+  margin-bottom: 1rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.sejarah-text p {
+  color: #dcd6c1;
+  font-size: 1rem;
+  max-width: 600px;
+}
+
+/* --- MACAM SECTION --- */
+.macam {
+  background-color: #232323; 
+  padding: 2rem 0;
+}
+
+.macam h3 {
+  text-align: center;
+  color: #d7c89e; 
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.macam-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 0 2rem; 
+}
+
+.macam-item {
+  background-color: #2e2e2e; 
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 1rem; 
+}
+
+.macam-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px; 
+}
+
+.macam-item h4 {
+  color: #f0e8d2; 
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  padding: 1rem 0; 
+  text-align: center; 
+}
+
+.macam p {
+  color: #dcd6c1;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 30px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.macam-item p {
+  color: #dcd6c1; 
+  font-size: 1rem;
+  padding: 0 0 1rem; 
+  text-align: center; 
+  margin-bottom: 1.5rem; 
+}
+
+/* --- TENTANG --- */
+.about {
+  background-color: #2e2e2e; 
+  padding: 3rem 0; 
+}
+
+.about h3 {
+  text-align: center;
+  color: #d7c89e; 
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.about p {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #dcd6c1;
+  margin-top: 1rem;
+  line-height: 1.6; 
+  max-width: 700px; 
+  margin-left: auto; 
+  margin-right: auto; 
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #111;
+  color: #bbb;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+footer a {
+  color: #d7c89e;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+
+  /*--- NAVBAR ---*/
+  header h1 {
+    font-size: 1.2rem;
+  }
+
+  header nav ul {
+    align-items: center; 
+  }
+
+  header nav ul li {
+    margin: 0rem 0; 
+  }
+
+  /* --- HERO --- */
+  .hero {
+    height: auto; 
+    padding: 3rem 1rem; 
+  }
+
+  .hero h2 {
+    font-size: 1.8rem; 
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .hero p {
+    font-size: 1rem; 
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .hero a.btn {
+    padding: 0.8rem 2rem; 
+  }
+  /* --- SEJARAH ---*/
+  .sejarah img{
+    height: 200px;
+  }
+
+  /* --- MACAM --- */
+    .macam h3 {
+    font-size: 1.5rem;
+  }
+
+  .macam-container {
+    grid-template-columns: 1fr; 
+    padding: 0 1rem; 
+  }
+
+  .macam-item {
+    margin-bottom: 1.5rem; 
+  }
+
+  .macam-item h4 {
+    font-size: 1.2rem; 
+  }
+
+  .macam p {
+    font-size: 1rem; 
+  }
+
+  .macam-item img {
+    height: 180px; 
+  }
+
+   /* --- TENTANG --- */
+  .about {
+    flex-direction: column; 
+    text-align: center; 
+  }
+
+  .about p {
+    font-size: 1rem; 
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+}
